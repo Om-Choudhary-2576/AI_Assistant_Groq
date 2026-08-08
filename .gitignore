@@ -1,0 +1,21 @@
+# API Key / Environment file
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# VS Code
+.vscode/
+
+# Python logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
